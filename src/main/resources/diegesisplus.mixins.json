@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "com.forgecore.diegesisplus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.forgecore.diegesisplus.mixin.ModMixinPlugin",
+  "client": [
+    "core.DiegesisClientRuntimeMixin",
+    "core.FocusControllerMixin",
+    "core.HotbarLayoutMixin",
+    "core.FocusScreenMixin",
+    "vanilla.VanillaConfigMixin",
+    "vanilla.StationHoverMixin",
+    "vanilla.FinalShotMixin",
+    "vanilla.VanillaRecipeBookMixin",
+    "delight.DelightConfigMixin",
+    "delight.DelightRecipeBookMixin",
+    "letsdo.LetsDoConfigMixin",
+    "letsdo.LetsDoRecipeBookMixin",
+    "core.JeiRuntimeMixin",
+    "vanilla.VanillaBookMathMixin",
+    "delight.DelightBookMathMixin",
+    "letsdo.LetsDoBookMathMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

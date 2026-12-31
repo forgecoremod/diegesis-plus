@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/forgecoremod"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://modrinth.com/user/ForgeCore"
+authors="${mod_authors}"
+description='''
+Client-side QoL addon for Diegesis and the Hands-On mod suite.
+Adds instant 3D/vanilla switching, per-block overrides, camera framing and speed presets, recipe pinning, JEI/EMI ingredient lookup, and 3D recipe book controls.
+
+GitHub: https://github.com/forgecoremod
+Modrinth: https://modrinth.com/user/ForgeCore
+CurseForge: https://www.curseforge.com/members/forgecore/projects
+'''
+
+[[mixins]]
+config="diegesisplus.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="${neo_version_range}"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.${mod_id}]]
+modId="diegesis"
+type="required"
+versionRange="[1.0.0-beta,)"
+ordering="AFTER"
+side="CLIENT"
